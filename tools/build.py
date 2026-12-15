@@ -2,6 +2,7 @@
 """Read IQ: strict, loss-aware extraction from supplied three-column Word tables."""
 import hashlib,json,re,shutil,zipfile
 from pathlib import Path
+from topic_cards_build import add_topic_cards
 from xml.etree import ElementTree as ET
 ROOT=Path(__file__).resolve().parents[1]
 CONTENT=ROOT/'Read Irfanul Quran'
@@ -244,6 +245,7 @@ def build():
  verse_index_url = f'documents/verse-index-{verse_index_hash}.json'
  catalogue['verseIndex'] = verse_index_url
  payloads[verse_index_url] = verse_index
+ add_topic_cards(ROOT, catalogue, payloads)
  catalogue['revision']=hashlib.sha256(json.dumps(catalogue,ensure_ascii=False,sort_keys=True).encode()).hexdigest()[:16]
  # Parse everything before touching the previous generated snapshot.
  stage=ROOT/'_site-next';out=ROOT/'_site'
@@ -259,6 +261,7 @@ def build():
 
  for url,payload in payloads.items():(stage/url).write_text(json.dumps(payload,ensure_ascii=False),encoding='utf-8')
  (stage/'library.json').write_text(json.dumps(catalogue,ensure_ascii=False),encoding='utf-8')
+ shutil.copytree(ROOT/'topic-cards',stage/'topic-cards')
  shutil.copy2(ROOT/'interface.html',stage/'index.html')
  for name in ('app.js','favicon.svg','CNAME','.nojekyll'):shutil.copy2(ROOT/name,stage/name)
  # READIQ_ABOUT_V1

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Topic Cards · Read IQ</title><link rel="stylesheet" href="cards.css?v=10"><script defer src="exports.js?v=10"></script><script defer src="cards.js?v=11"></script></head>
+<body><header><a id="back" href="#">← Back</a><strong>Topic Cards</strong><a id="reader" href="../">Read IQ</a></header>
+<main><nav aria-label="Choose reading"><label>Para <select id="para"><option value="">All 30 paras</option></select></label><label>Topic <select id="topic" disabled><option value="">Choose a para</option></select></label></nav>
+<p id="status" role="status"></p><h1 id="heading">Choose a para</h1><div id="grid"></div>
+<section id="detail" hidden><div class="controls">
+<button id="previous">← Previous</button><button id="next">Next →</button>
+<fieldset id="language" class="card-choice"><legend>Display languages</legend>
+ <label><input type="checkbox" name="card-language" value="en" checked><span>English</span></label>
+ <label><input type="checkbox" name="card-language" value="ar"><span>Arabic</span></label>
+ <label><input type="checkbox" name="card-language" value="ur"><span>Urdu</span></label>
+</fieldset>
+<fieldset id="design" class="card-choice"><legend>Design</legend>
+ <label><input type="radio" name="card-design" value="Classic" checked><span>Classic</span></label>
+ <label><input type="radio" name="card-design" value="Midnight"><span>Midnight</span></label>
+ <label><input type="radio" name="card-design" value="Editorial"><span>Editorial</span></label>
+ <label><input type="radio" name="card-design" value="Creative"><span>Creative</span></label>
+</fieldset>
+</div><div class="controls card-actions"><button id="listen">Listen &amp; Read</button><button id="slides">Slideshow</button><button id="settings">⚙ Settings</button><button id="copy">Copy Text</button><button id="jpg">JPG</button><button id="pdf">PDF</button><button id="word">Word</button></div>
+<section class="prompt-panel" aria-labelledby="prompt-heading">
+ <div class="prompt-intro">
+  <h2 id="prompt-heading">AI Prompts</h2>
+  <p>Select a prompt, click <strong>Copy Text</strong>, then paste into your AI tool. You can also write your own prompt.</p>
+ </div>
+ <div id="prompt-buttons" class="prompt-options" role="group" aria-label="Explanation prompts"></div>
+ <fieldset class="copy-languages"><legend>Copy languages</legend>
+  <label><input id="copy-ar" type="checkbox"> Arabic</label>
+  <label><input id="copy-ur" type="checkbox"> Urdu</label>
+  <label><input id="copy-en" type="checkbox" checked> English</label>
+ </fieldset>
+ <p class="prompt-note">AI explanations are for general understanding and may contain errors. For deeper study, consult reliable tafsir works by qualified scholars.</p>
+</section>
+<article id="card"></article></section></main>
+<dialog id="copy-notice" aria-labelledby="copy-notice-title" aria-describedby="copy-feedback">
+ <form method="dialog">
+  <h2 id="copy-notice-title"></h2>
+  <p id="copy-feedback"></p>
+  <button autofocus>Close</button>
+ </form>
+</dialog>
+<dialog id="preferences"><form method="dialog"><h2>Listening settings</h2><label>Each verse repeats (1–100)<input id="each" type="number" min="1" max="100" required></label><label>Whole card rounds (1–100)<input id="rounds" type="number" min="1" max="100" required></label><label>Speed <select id="rate"><option value="0.75">Slow</option><option value="0.9">Clear</option><option value="1">Normal</option></select></label><label>Voice <select id="voice"></select></label><button>Done</button></form></dialog>
+<dialog id="player"><div class="controls"><button id="play">Play</button><button id="stop">Stop</button><button id="prevVerse">←</button><button id="nextVerse">→</button><button id="playerSettings">⚙ Settings</button><button id="playerFullscreen">Fullscreen</button><button id="close">Close</button><output id="progress"></output></div><div id="stage"></div></dialog>
+</body></html>

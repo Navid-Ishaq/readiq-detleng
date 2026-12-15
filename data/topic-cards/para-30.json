@@ -1,0 +1,402 @@
+{
+  "schemaVersion": 1,
+  "para": 30,
+  "cards": [
+    {
+      "number": 1,
+      "title": "The Great News That People Dispute",
+      "from": "P30-S78-1",
+      "to": "P30-S78-5"
+    },
+    {
+      "number": 2,
+      "title": "The Signs of Creation, Rest and Provision",
+      "from": "P30-S78-6",
+      "to": "P30-S78-16"
+    },
+    {
+      "number": 3,
+      "title": "The Appointed Day and the Reckoning of the Deniers",
+      "from": "P30-S78-17",
+      "to": "P30-S78-30"
+    },
+    {
+      "number": 4,
+      "title": "The Reward of the Godfearing and the Day of Truth",
+      "from": "P30-S78-31",
+      "to": "P30-S78-40"
+    },
+    {
+      "number": 5,
+      "title": "The Opening Oaths and the Sudden Gathering",
+      "from": "P30-S79-1",
+      "to": "P30-S79-14"
+    },
+    {
+      "number": 6,
+      "title": "Moses’ Call to Pharaoh and the Consequences of Arrogance",
+      "from": "P30-S79-15",
+      "to": "P30-S79-26"
+    },
+    {
+      "number": 7,
+      "title": "The Creation of the Heavens and the Earth as Provision",
+      "from": "P30-S79-27",
+      "to": "P30-S79-33"
+    },
+    {
+      "number": 8,
+      "title": "The Overwhelming Hour and the Two Destinies",
+      "from": "P30-S79-34",
+      "to": "P30-S79-46"
+    },
+    {
+      "number": 9,
+      "title": "Giving Attention to the Sincere Seeker",
+      "from": "P30-S80-1",
+      "to": "P30-S80-10"
+    },
+    {
+      "number": 10,
+      "title": "The Reminder and Its Honoured Pages",
+      "from": "P30-S80-11",
+      "to": "P30-S80-16"
+    },
+    {
+      "number": 11,
+      "title": "Human Origins, Death and Resurrection",
+      "from": "P30-S80-17",
+      "to": "P30-S80-23"
+    },
+    {
+      "number": 12,
+      "title": "Reflecting on the Food That Sustains Us",
+      "from": "P30-S80-24",
+      "to": "P30-S80-32"
+    },
+    {
+      "number": 13,
+      "title": "The Deafening Blast and the Faces of That Day",
+      "from": "P30-S80-33",
+      "to": "P30-S80-42"
+    },
+    {
+      "number": 14,
+      "title": "The Upheaval of the Last Day and the Deeds Laid Open",
+      "from": "P30-S81-1",
+      "to": "P30-S81-14"
+    },
+    {
+      "number": 15,
+      "title": "The Trustworthiness of Revelation and the Call to the Straight Path",
+      "from": "P30-S81-15",
+      "to": "P30-S81-29"
+    },
+    {
+      "number": 16,
+      "title": "The Heavens Split Open and the Question of Human Ingratitude",
+      "from": "P30-S82-1",
+      "to": "P30-S82-8"
+    },
+    {
+      "number": 17,
+      "title": "The Recording Angels and Allah’s Authority on the Day of Recompense",
+      "from": "P30-S82-9",
+      "to": "P30-S82-19"
+    },
+    {
+      "number": 18,
+      "title": "Honest Measures and Standing Before the Lord",
+      "from": "P30-S83-1",
+      "to": "P30-S83-6"
+    },
+    {
+      "number": 19,
+      "title": "The Record of the Wrongdoers and Hearts Rusted by Deeds",
+      "from": "P30-S83-7",
+      "to": "P30-S83-17"
+    },
+    {
+      "number": 20,
+      "title": "The Record of the Righteous and the Spring of Tasnim",
+      "from": "P30-S83-18",
+      "to": "P30-S83-28"
+    },
+    {
+      "number": 21,
+      "title": "Mockery in This Life and Its Reversal at Judgment",
+      "from": "P30-S83-29",
+      "to": "P30-S83-36"
+    },
+    {
+      "number": 22,
+      "title": "Meeting Your Lord and Receiving the Record of Deeds",
+      "from": "P30-S84-1",
+      "to": "P30-S84-15"
+    },
+    {
+      "number": 23,
+      "title": "Passing Through Stages and Responding to the Quran",
+      "from": "P30-S84-16",
+      "to": "P30-S84-25"
+    },
+    {
+      "number": 24,
+      "title": "The People of the Trench and the Persecution of Believers",
+      "from": "P30-S85-1",
+      "to": "P30-S85-11"
+    },
+    {
+      "number": 25,
+      "title": "The Forgiving and Loving Lord and the Preserved Quran",
+      "from": "P30-S85-12",
+      "to": "P30-S85-22"
+    },
+    {
+      "number": 26,
+      "title": "The Night Visitor and Allah’s Power to Restore Life",
+      "from": "P30-S86-1",
+      "to": "P30-S86-10"
+    },
+    {
+      "number": 27,
+      "title": "The Decisive Word and the Futility of Human Schemes",
+      "from": "P30-S86-11",
+      "to": "P30-S86-17"
+    },
+    {
+      "number": 28,
+      "title": "Glorifying the Most High and Being Guided Toward Ease",
+      "from": "P30-S87-1",
+      "to": "P30-S87-8"
+    },
+    {
+      "number": 29,
+      "title": "The Reminder, Purification and the Lasting Life to Come",
+      "from": "P30-S87-9",
+      "to": "P30-S87-19"
+    },
+    {
+      "number": 30,
+      "title": "The Overwhelming Day and the Two Outcomes",
+      "from": "P30-S88-1",
+      "to": "P30-S88-16"
+    },
+    {
+      "number": 31,
+      "title": "Reflecting on Creation and the Duty to Remind",
+      "from": "P30-S88-17",
+      "to": "P30-S88-26"
+    },
+    {
+      "number": 32,
+      "title": "The Oaths of Dawn and the Downfall of Tyrants",
+      "from": "P30-S89-1",
+      "to": "P30-S89-14"
+    },
+    {
+      "number": 33,
+      "title": "Wealth and Hardship as Tests and the Rights of Those in Need",
+      "from": "P30-S89-15",
+      "to": "P30-S89-20"
+    },
+    {
+      "number": 34,
+      "title": "Regret on the Day of Judgment",
+      "from": "P30-S89-21",
+      "to": "P30-S89-26"
+    },
+    {
+      "number": 35,
+      "title": "The Tranquil Soul Returns to Its Lord",
+      "from": "P30-S89-27",
+      "to": "P30-S89-30"
+    },
+    {
+      "number": 36,
+      "title": "Human Struggle, Boastfulness and the Two Paths",
+      "from": "P30-S90-1",
+      "to": "P30-S90-10"
+    },
+    {
+      "number": 37,
+      "title": "The Steep Path of Freedom, Feeding and Mutual Mercy",
+      "from": "P30-S90-11",
+      "to": "P30-S90-20"
+    },
+    {
+      "number": 38,
+      "title": "The Soul and the Choice Between Purification and Corruption",
+      "from": "P30-S91-1",
+      "to": "P30-S91-10"
+    },
+    {
+      "number": 39,
+      "title": "Thamud and the Consequences of Rebellion",
+      "from": "P30-S91-11",
+      "to": "P30-S91-15"
+    },
+    {
+      "number": 40,
+      "title": "The Different Paths of Generosity and Miserliness",
+      "from": "P30-S92-1",
+      "to": "P30-S92-11"
+    },
+    {
+      "number": 41,
+      "title": "Giving for Allah’s Pleasure and the Promise of Contentment",
+      "from": "P30-S92-12",
+      "to": "P30-S92-21"
+    },
+    {
+      "number": 42,
+      "title": "Divine Reassurance and Kindness to Orphans and Those Who Ask",
+      "from": "P30-S93-1",
+      "to": "P30-S93-11"
+    },
+    {
+      "number": 43,
+      "title": "Ease with Hardship and Turning Earnestly to Allah",
+      "from": "P30-S94-1",
+      "to": "P30-S94-8"
+    },
+    {
+      "number": 44,
+      "title": "Human Dignity, Righteous Deeds and Allah’s Judgment",
+      "from": "P30-S95-1",
+      "to": "P30-S95-8"
+    },
+    {
+      "number": 45,
+      "title": "Read in the Name of Your Lord Who Taught by the Pen",
+      "from": "P30-S96-1",
+      "to": "P30-S96-5"
+    },
+    {
+      "number": 46,
+      "title": "The Presumption of Self-Sufficiency and the Return to Allah",
+      "from": "P30-S96-6",
+      "to": "P30-S96-8"
+    },
+    {
+      "number": 47,
+      "title": "Obstructing Prayer and Drawing Near Through Prostration",
+      "from": "P30-S96-9",
+      "to": "P30-S96-19"
+    },
+    {
+      "number": 48,
+      "title": "The Night of Destiny and Peace Until Dawn",
+      "from": "P30-S97-1",
+      "to": "P30-S97-5"
+    },
+    {
+      "number": 49,
+      "title": "The Clear Proof and Sincere Worship",
+      "from": "P30-S98-1",
+      "to": "P30-S98-5"
+    },
+    {
+      "number": 50,
+      "title": "The Two Outcomes and the Reward of Righteous Deeds",
+      "from": "P30-S98-6",
+      "to": "P30-S98-8"
+    },
+    {
+      "number": 51,
+      "title": "The Earth’s Testimony and an Atom’s Weight of Deeds",
+      "from": "P30-S99-1",
+      "to": "P30-S99-8"
+    },
+    {
+      "number": 52,
+      "title": "The Charging Horses and the Exposure of Human Ingratitude",
+      "from": "P30-S100-1",
+      "to": "P30-S100-11"
+    },
+    {
+      "number": 53,
+      "title": "The Striking Calamity and the Weighing of Deeds",
+      "from": "P30-S101-1",
+      "to": "P30-S101-11"
+    },
+    {
+      "number": 54,
+      "title": "Rivalry for More and Accountability for Blessings",
+      "from": "P30-S102-1",
+      "to": "P30-S102-8"
+    },
+    {
+      "number": 55,
+      "title": "Time, Faith, Good Deeds, Truth and Patience",
+      "from": "P30-S103-1",
+      "to": "P30-S103-3"
+    },
+    {
+      "number": 56,
+      "title": "Slander, Hoarded Wealth and the Crushing Fire",
+      "from": "P30-S104-1",
+      "to": "P30-S104-9"
+    },
+    {
+      "number": 57,
+      "title": "The People of the Elephant and the Defeat of Their Plan",
+      "from": "P30-S105-1",
+      "to": "P30-S105-5"
+    },
+    {
+      "number": 58,
+      "title": "Quraysh, Provision and Security from Fear",
+      "from": "P30-S106-1",
+      "to": "P30-S106-4"
+    },
+    {
+      "number": 59,
+      "title": "Sincere Worship and the Duty of Everyday Kindness",
+      "from": "P30-S107-1",
+      "to": "P30-S107-7"
+    },
+    {
+      "number": 60,
+      "title": "Abundant Goodness, Prayer and Sacrifice",
+      "from": "P30-S108-1",
+      "to": "P30-S108-3"
+    },
+    {
+      "number": 61,
+      "title": "Steadfastness in Worship and Distinct Paths of Faith",
+      "from": "P30-S109-1",
+      "to": "P30-S109-6"
+    },
+    {
+      "number": 62,
+      "title": "Allah’s Help, Victory and the Call to Seek Forgiveness",
+      "from": "P30-S110-1",
+      "to": "P30-S110-3"
+    },
+    {
+      "number": 63,
+      "title": "Abu Lahab and the Failure of Wealth to Save",
+      "from": "P30-S111-1",
+      "to": "P30-S111-5"
+    },
+    {
+      "number": 64,
+      "title": "The Oneness and Incomparability of Allah",
+      "from": "P30-S112-1",
+      "to": "P30-S112-4"
+    },
+    {
+      "number": 65,
+      "title": "Seeking Allah’s Protection from Harm and Envy",
+      "from": "P30-S113-1",
+      "to": "P30-S113-5"
+    },
+    {
+      "number": 66,
+      "title": "Seeking Refuge with the Lord of Humanity from Whispering Evil",
+      "from": "P30-S114-1",
+      "to": "P30-S114-6"
+    }
+  ]
+}

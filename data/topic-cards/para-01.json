@@ -1,0 +1,24 @@
+{"schemaVersion": 1,
+ "para": 1,
+ "cards": [
+  {"number": 1, "title": "Praise and the Straight Path", "from": "P01-S1-1", "to": "P01-S1-7"},
+  {"number": 2, "title": "Guidance and Responses to It", "from": "P01-S2-1", "to": "P01-S2-7"},
+  {"number": 3, "title": "Hypocrisy and Its Parables", "from": "P01-S2-8", "to": "P01-S2-20"},
+  {"number": 4, "title": "Worship, Revelation, and Creation", "from": "P01-S2-21", "to": "P01-S2-29"},
+  {"number": 5, "title": "Adam, Repentance, and Guidance", "from": "P01-S2-30", "to": "P01-S2-39"},
+  {"number": 6, "title": "The Covenant, Prayer, and Patience", "from": "P01-S2-40", "to": "P01-S2-48"},
+  {"number": 7, "title": "Deliverance from Pharaoh and the Calf", "from": "P01-S2-49", "to": "P01-S2-56"},
+  {"number": 8, "title": "Provision and Accountability", "from": "P01-S2-57", "to": "P01-S2-62"},
+  {"number": 9, "title": "The Covenant at Sinai and the Sabbath", "from": "P01-S2-63", "to": "P01-S2-66"},
+  {"number": 10, "title": "The Cow and the Hardening of Hearts", "from": "P01-S2-67", "to": "P01-S2-74"},
+  {"number": 11, "title": "Altering Scripture and False Assurances", "from": "P01-S2-75", "to": "P01-S2-82"},
+  {"number": 12, "title": "Duties to Others and the Broken Covenant", "from": "P01-S2-83", "to": "P01-S2-86"},
+  {"number": 13, "title": "Rejecting Revelation and Claims about the Hereafter", "from": "P01-S2-87", "to": "P01-S2-96"},
+  {"number": 14, "title": "Gabriel, Revelation, and the Account of Magic", "from": "P01-S2-97", "to": "P01-S2-103"},
+  {"number": 15, "title": "Respectful Address, Revelation, and Steadfastness", "from": "P01-S2-104", "to": "P01-S2-110"},
+  {"number": 16, "title": "Claims to Salvation and Sincere Submission", "from": "P01-S2-111", "to": "P01-S2-123"},
+  {"number": 17, "title": "Abraham, the Sacred House, and Supplication", "from": "P01-S2-124", "to": "P01-S2-129"},
+  {"number": 18, "title": "The Faith of Abraham and Jacob’s Counsel", "from": "P01-S2-130", "to": "P01-S2-134"},
+  {"number": 19, "title": "Faith in the Prophets and Personal Accountability", "from": "P01-S2-135", "to": "P01-S2-141"}
+ ]
+}
