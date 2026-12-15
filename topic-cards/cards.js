@@ -430,7 +430,7 @@ function copyPayload() {
   ? verses.map(verse=>verse[languages[0]])
   : verses.map(verse=>[verse.code,...languages.map(lang=>names[lang]+': '+verse[lang])].join('\n'));
  const passage = [title,reference({from,to}),...content].join('\n\n');
- if (!activePrompt) return passage;
+ if (!activePrompt) return 'Para '+pad(selected.para)+' · Card '+selected.card.number+'\n'+passage;
  return [prompts[activePrompt][1],promptLimits[activePrompt.slice(0,2)],
   activePrompt.startsWith('UR')?'فراہم کردہ آیات اور تراجم':'Supplied verses and translations',passage].join('\n\n');
 }

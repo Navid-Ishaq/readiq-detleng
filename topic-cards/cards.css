@@ -76,3 +76,6 @@
 #player:not(.slides){background:var(--reading-paper,#f6f5ee);color:var(--reading-ink,#153542)}
 #player.slides #stage{display:block;align-content:safe center;scrollbar-width:none}
 #player.slides #stage span{width:100%;margin:0;line-height:inherit}
+
+#copy{background:#f5ca67;color:#21352e;border-color:#a66b12;font-weight:700}
+#copy:hover:not(:disabled){background:#ffdb86}
